@@ -11,15 +11,12 @@
             <li>€6,00 voor een blok</li>
             <li>€10,00 voor de hele dag (blok 4 en 5)</li>
           </ul>
-          Ook zullen er drie exclusieve 💞Valentijns-tandems💞 te huren zijn, voor de volgende prijs:
-          <ul>
-            <li>€15,00 voor een blok</li>
-          </ul>
+          
           <b>
             Let op dat er alleen gepind kan worden.
           </b>
           <br>
-          De fietsen worden verhuurd op het terrein van Lijm en Cultuur.
+          De fietsen worden verhuurd op het terrein van Proteus-Eretes.
           Let er wel op dat de fietsen tijdig worden teruggebracht om extra
           kosten te vermijden.
       </v-card-text>

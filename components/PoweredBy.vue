@@ -33,9 +33,7 @@
       <a style="width: 100%; display: inline-block;" href="//www.concept2.nl">
         <v-img class="logos" src="/Concept2_logo_2color_BlackGreen.png" />
       </a>
-      <a style="width: 100%; display: inline-block;" href="//www.roeigoed.nl">
-        <v-img class="logos" src="/roeigoed.jpeg" />
-      </a>
+      
     </div>
 
   </v-card>
